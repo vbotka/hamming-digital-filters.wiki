@@ -2,7 +2,9 @@
 
 ## Examples
 
-### gradient.gradient_nr
+### Module gradient. Differentiation Filters.
+
+#### gradient.gradient_nr
 
 Reference: Chapter 6.4 A Differentiation Filter. Nonrecursive.
 
@@ -52,7 +54,7 @@ dist_d = distance(z[7:-7], drdx_7[7:-7])
 drdx_n = np.gradient(r, dx)
 ```
 
-#### Compare results for various lengths of the filter. Differentiate smooth sin(x).
+##### Compare results for various lengths of the filter. Differentiate smooth sin(x).
 
 ```python
 plt.title("gradient_nr fc=0.1, N=5,7,9")
@@ -63,7 +65,7 @@ plt.show()
 ```
 ![Figure. 1.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_1.png)
 
-#### Result for N=7. Differentiate smooth sin(x).
+##### Result for N=7. Differentiate smooth sin(x).
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7")
@@ -74,7 +76,7 @@ plt.show()
 ```
 ![Figure 2.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_2.png)
 
-#### Result for N=7. Differentiate sin(x) with random noise.
+##### Result for N=7. Differentiate sin(x) with random noise.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
@@ -88,7 +90,7 @@ plt.show()
 ![Figure 3.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_3.png)
 
 
-#### Result of numpy.gradient. Differentiate sin(x) with random noise.
+##### Result of numpy.gradient. Differentiate sin(x) with random noise.
 
 ```python
 plt.title("NumPy gradient filter")
@@ -100,7 +102,9 @@ plt.show()
 ![Figure 4.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_4.png)
 
 
-### lowpass.lowpass_nr
+### Module lowpass. Low-Pass Filters.
+
+#### lowpass.lowpass_nr
 
 Reference: Chapter 6.2 A Low-Pass Filter Design. Nonrecursive.
 
@@ -159,7 +163,7 @@ ds2dx = hdfg.gradient_nr(s2, dx, fc, nfp)
 dist_d2 = distance(z[nnfp:-nnfp], ds2dx[nnfp:-nnfp])
 ```
 
-#### Differentiate sin(x) with random noise.
+##### Differentiate sin(x) with random noise.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
@@ -173,7 +177,7 @@ plt.show()
 ![Figure 5.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_5.png)
 
 
-#### Hamming Low-Pass filter fc=0.1 N=7. Reduce noise.
+##### Hamming Low-Pass filter fc=0.1 N=7. Reduce noise.
 
 ```python
 plt.title("lowpass_nr fc=0.1, N=7, dist f="
@@ -186,7 +190,7 @@ plt.show()
 ![Figure 6.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_6.png)
 
 
-#### Differentiate sin(x) with random noise. Noise reduces by Low-Pass filter.
+##### Differentiate sin(x) with random noise. Noise is reduced by the lowpass_nr filter.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
@@ -200,7 +204,7 @@ plt.show()
 ![Figure 7.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_7.png)
 
 
-#### Differentiate sin(x) with random noise.  Noise reduces twice by Low-Pass filter.
+##### Differentiate sin(x) with random noise. Noise is reduced twice by the lowpass_nr filter.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
