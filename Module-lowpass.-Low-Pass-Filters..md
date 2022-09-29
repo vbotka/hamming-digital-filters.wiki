@@ -1,4 +1,4 @@
-#### lowpass.lowpass_nr
+### lowpass.lowpass_nr
 
 Reference: Chapter 6.2 A Low-Pass Filter Design. Nonrecursive.
 
@@ -178,7 +178,7 @@ plt.title("gradient_nr fc=0.1, N=7, dist f="
           + print_to_string(dist_r) + ", dist df="
           + print_to_string(dist_d))
 plt.xlabel("x")
-plt.ylabel("sin(x)+random()/100, cos(x),  d(sin(x))/dx")
+plt.ylabel("sin(x)+random()/100, cos(x), d(sin(x))/dx")
 plt.plot(x, r, x, z, x[nfp:-nfp], drdx[nfp:-nfp])
 plt.show()
 ```
@@ -205,7 +205,7 @@ plt.title("gradient_nr fc=0.1, N=7, dist f="
           + print_to_string(dist_s1) + ", dist df="
           + print_to_string(dist_d1))
 plt.xlabel("x")
-plt.ylabel("sin(x)+random()/50, cos(x),  d(sin(x))/dx")
+plt.ylabel("sin(x)+random()/50, cos(x), d(sin(x))/dx")
 plt.plot(x[nfp:-nfp], s1[nfp:-nfp], x, z, x[nnfp:-nnfp], ds1dx[nnfp:-nnfp])
 plt.show()
 ```
@@ -219,7 +219,7 @@ plt.title("gradient_nr fc=0.1, N=7, dist f="
           + print_to_string(dist_s2) + ", dist df="
           + print_to_string(dist_d2))
 plt.xlabel("x")
-plt.ylabel("sin(x)+random()/100, cos(x),  d(sin(x))/dx")
+plt.ylabel("sin(x)+random()/100, cos(x), d(sin(x))/dx")
 plt.plot(x[nfp:-nfp], s2[nfp:-nfp], x, z, x[nnfp:-nnfp], ds2dx[nnfp:-nnfp])
 plt.show()
 ```
