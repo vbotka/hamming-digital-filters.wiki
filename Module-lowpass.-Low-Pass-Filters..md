@@ -1,5 +1,3 @@
-### Module lowpass. Low-Pass Filters.
-
 #### lowpass.lowpass_nr
 
 Reference: Chapter 6.2 A Low-Pass Filter Design. Nonrecursive.
@@ -59,7 +57,7 @@ ds2dx = hdfg.gradient_nr(s2, dx, fc, nfp)
 dist_d2 = distance(z[nnfp:-nnfp], ds2dx[nnfp:-nnfp])
 ```
 
-##### Differentiate sin(x) with random noise.
+1. Differentiate sin(x) with random noise.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
@@ -73,7 +71,7 @@ plt.show()
 ![Figure 5.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_5.png)
 
 
-##### Hamming Low-Pass filter fc=0.1 N=7. Reduce noise.
+2. Hamming Low-Pass filter fc=0.1 N=7. Reduce noise.
 
 ```python
 plt.title("lowpass_nr fc=0.1, N=7, dist f="
@@ -86,7 +84,7 @@ plt.show()
 ![Figure 6.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_6.png)
 
 
-##### Differentiate sin(x) with random noise. Noise is reduced by the lowpass_nr filter.
+3. Differentiate sin(x) with random noise. Noise is reduced by the lowpass_nr filter.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
@@ -100,7 +98,7 @@ plt.show()
 ![Figure 7.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_7.png)
 
 
-##### Differentiate sin(x) with random noise. Noise is reduced twice by the lowpass_nr filter.
+4. Differentiate sin(x) with random noise. Noise is reduced twice by the lowpass_nr filter.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
