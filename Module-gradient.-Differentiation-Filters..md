@@ -1,5 +1,3 @@
-### Module gradient. Differentiation Filters.
-
 #### gradient.gradient_nr
 
 Reference: Chapter 6.4 A Differentiation Filter. Nonrecursive.
