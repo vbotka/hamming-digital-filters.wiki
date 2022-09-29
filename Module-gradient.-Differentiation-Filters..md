@@ -48,7 +48,7 @@ dist_d = distance(z[7:-7], drdx_7[7:-7])
 drdx_n = np.gradient(r, dx)
 ```
 
-##### Compare results for various lengths of the filter. Differentiate smooth sin(x).
+1. Compare results for various lengths of the filter. Differentiate smooth sin(x).
 
 ```python
 plt.title("gradient_nr fc=0.1, N=5,7,9")
@@ -59,7 +59,7 @@ plt.show()
 ```
 ![Figure. 1.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_1.png)
 
-##### Result for N=7. Differentiate smooth sin(x).
+2. Result for N=7. Differentiate smooth sin(x).
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7")
@@ -70,7 +70,7 @@ plt.show()
 ```
 ![Figure 2.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_2.png)
 
-##### Result for N=7. Differentiate sin(x) with random noise.
+3. Result for N=7. Differentiate sin(x) with random noise.
 
 ```python
 plt.title("gradient_nr fc=0.1, N=7, dist f="
@@ -84,7 +84,7 @@ plt.show()
 ![Figure 3.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_3.png)
 
 
-##### Result of numpy.gradient. Differentiate sin(x) with random noise.
+4. Result of numpy.gradient. Differentiate sin(x) with random noise.
 
 ```python
 plt.title("NumPy gradient filter")
