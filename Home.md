@@ -4,8 +4,8 @@ Digital filters by R.W.Hamming. Implementation.
 
 ## Modules
 
-* gradient. Differentiation Filters
-* lowpass. Low-Pass Filters
+* [gradient. Differentiation Filters](https://github.com/vbotka/hamming-digital-filters/wiki/Module-gradient.-Differentiation-Filters.). Differentiation Filters
+* [lowpass. Low-Pass Filters](https://github.com/vbotka/hamming-digital-filters/wiki/Module-lowpass.-Low-Pass-Filters.). Low-Pass Filters
 
 ## References
 
