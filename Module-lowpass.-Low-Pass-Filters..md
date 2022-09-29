@@ -71,7 +71,7 @@ plt.show()
 ![Figure 5.](https://github.com/vbotka/hamming-digital-filters/blob/master/doc/figures/Figure_5.png)
 
 
-2. Hamming Low-Pass filter fc=0.1 N=7. Reduce noise.
+2. Hamming Low-Pass filter nonrecursive fc=0.1 N=7. Reduce noise.
 
 ```python
 plt.title("lowpass_nr fc=0.1, N=7, dist f="
